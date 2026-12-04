@@ -1,0 +1,22 @@
+# API secrets
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ml-env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Unnecessary local files
+movies.pkl
+similarity.pkl
+tmdb_5000_credits.csv
+tmdb_5000_movies.csv
